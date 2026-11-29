@@ -1,6 +1,6 @@
 ## Mohammed Ali Rizvi
 
-**Analytics engineer in Austin, TX.** I turn hundreds of one-off queries into tested data models people trust.
+**Analytics engineer in Austin, TX.** I unify multiple sources of data into single source of truth, and I steer my colleagues from vibe-coded queries towards tested data models that they can trust.
 
 Senior Product Analytics Manager at **Nova Credit**, previously **Oracle** and **Stripe**. Thirteen years of building the model, testing it, and shipping it to the people who make decisions.
 
